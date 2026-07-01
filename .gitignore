@@ -1,0 +1,11 @@
+# WorkBuddy
+.workbuddy/
+
+# Python
+__pycache__/
+*.pyc
+
+# System
+.DS_Store
+
+.tushare_token.txt
